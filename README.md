@@ -15,7 +15,7 @@ I love creating things, and right now that means web apps. I build with React, T
 | Project | What it is |
 |---|---|
 | **[Flowstate](https://github.com/Koanga-2026/flow-state)** | A focus timer you can start instantly, with no setup. I came up with the idea, was product owner on a team of three, and led the UX. Shipped in one week. |
-| **[Dissidence Website](https://dissidence-website.onrender.com)** | The official site for a Wellington metal band, built solo from plan to deploy. Tested, accessible and easy to find on search. |
+| **[Dissidence](https://github.com/brandon-bisson/dissidence)** | The official site for a Wellington metal band, built solo from plan to deploy. Tested, accessible and easy to find on search. |
 
 ### Stack
 
