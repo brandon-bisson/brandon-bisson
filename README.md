@@ -10,7 +10,7 @@ I'm open to remote work from Jan 2027.
 
 In the past, I've dabbled into working on cars with my grandad and was en route to becoming a mechanic.
 
-But deep down, I've always had a bigger purpose. I want to build things. As a kid, I dabbled into the basics of programming to create games.
+But deep down, I've always had a bigger purpose. I want to build things. As a kid, I remember dabbling into the basics of programming to create games.
 
 In the meantime, I've been working at New World where I break down difficult tasks simply to teach new employees, I stay calm under pressure while working with a diverse team, and I'm bringing these skills with me.
 
