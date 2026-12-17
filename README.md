@@ -18,7 +18,7 @@ I chose to study at [Dev Academy Aotearoa](https://devacademy.co.nz/) so that I 
 
 ## 🔨 What I've built
 
-- **[Flowstate](https://github.com/brandon-bisson/flowstate)** [Try it live](https://flow-state-uo3k.onrender.com/): A focus timer app. I led a team of 3 for an app that I had thought of. I set the vision, scope, led the UX, and we built Flowstate in one week.
+- **[Flowstate](https://github.com/brandon-bisson/flowstate)** [Try it live](https://flowstate-calm.vercel.app): A focus timer app. I led a team of 3 for an app that I had thought of. I set the vision, scope, led the UX, and we built Flowstate in one week.
 
 - **[Dissidence](https://github.com/brandon-bisson/dissidence)** [Try it live](https://dissidence-website.onrender.com): I wanted an online presence and one stop shop for my band. It's still a work in progress.
 
